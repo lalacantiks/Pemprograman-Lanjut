@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Bella</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: #f4f9ff;
+      color: #333;
+      line-height: 1.75;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: linear-gradient(90deg, #fd3f8b, #ef4e7e);
+      padding: 16px 40px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 38px;
+    }
+
+    nav a {
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      opacity: .95;
+      transition: .2s;
+    }
+
+    nav a:hover { opacity: 1; transform: scale(1.05); }
+
+    section {
+      width: 80%;
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 45px;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+    }
+
+    section h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+      font-weight: 700;
+      color: #c34590;
+      letter-spacing: .5px;
+    }
+
+    .highlight {
+      background:#fd3f8b;
+      padding: 3px 6px;
+      border-radius: 6px;
+    }
+
+    figure {
+      margin: 32px auto;
+      text-align: center;
+    }
+
+    figure img {
+      width: 300px;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: .3s;
+    }
+
+    figure img:hover {
+      transform: scale(1.03);
+    }
+
+    figure figcaption {
+      margin-top: 10px;
+      color: #666;
+      font-style: italic;
+    }
+
+    ul, ol { margin-left: 22px; margin-top: 10px; }
+    li { margin-bottom: 7px; }
+
+    article {
+      margin-top: 25px;
+      background: #f2f7ff;
+      padding: 22px;
+      border-radius: 12px;
+      border-left: 6px solid #fd3f8b;
+      transition: .2s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    article:hover {
+      transform: translateY(-3px);
+      background: #e8f1ff;
+    }
+
+    aside {
+      margin-top: 25px;
+      background: #ffffff;
+      padding: 22px;
+      border-radius: 12px;
+      border: 1px solid #f7b1c3;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+
+    fieldset {
+      margin-top: 35px;
+      padding: 25px;
+      border-radius: 12px;
+      border: 2px solid #cfe0ff;
+    }
+
+    legend {
+      background: #fd3f8b;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    form { display: flex; flex-direction: column; gap: 15px; margin-top: 15px; }
+
+    input, textarea {
+      padding: 13px;
+      border-radius: 8px;
+      border: 1px solid #f7b1c3;
+      background: #f8fbff;
+      font-size: 15px;
+      outline-color:#fd3f8b;
+      transition: .2s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #fd3f8b;
+      box-shadow: 0 0 6px #eeaac5(63,139,253,.4);
+    }
+
+    button {
+      padding: 13px;
+      border: none;
+      background: linear-gradient(90deg, #fd3f8b,#ee97ba);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    button:hover {
+      background: linear-gradient(90deg, #f49bbf);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="beranda">
+    <h2>Selamat Datang di Portfolio Saya</h2>
+
+    <p>
+      Halo! Saya <span class="highlight">Bella Alviana</span>, mahasiswa Sistem Informasi yang fokus pada 
+      <strong>Web Development</strong> dan <strong>UI/UX Design</strong>.
+    </p>
+
+    <figure>
+      <img src="belaaa.jpg" alt="Foto Profil">
+      <figcaption>Bella Alviana - Sang Master</figcaption>
+    </figure>
+
+    <h3>Keahlian Teknis</h3>
+    <ul>
+      <li>Frontend: HTML, CSS, JavaScript</li>
+      <li>Framework: React, Tailwind, Bootstrap</li>
+      <li>Version Control: Git & GitHub</li>
+      <li>UI Design: Figma</li>
+    </ul>
+
+    <h3>Pencapaian</h3>
+    <ol>
+      <li>🏆 Juara 2 Web Design Competition 2024</li>
+      <li>📱 5+ project web responsif</li>
+      <li>💼 Freelance Web Dev sejak 2023</li>
+      <li>👥 Kontributor komunitas developer</li>
+    </ol>
+  </section>
+
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya adalah Mahasiswa semester 3 di Insititut Teknologi Kalimantan Program Studi Sistem Informasi.
+      Saya masuk kuliah pada tahun 2024 dan belajar banyak hal di ITK ini mulai dari mengikuti organisasi hingga kepanitiaan.
+    </p>
+
+    <h3>🎓 Pendidikan</h3>
+     <p><strong>SMA Negeri 6 Balikpapan – Ilmu Pengetahuan Alam (2021–2024)</strong></p>
+    <p><strong>Institut Teknologi Kalimantan – Sistem Informasi (2024–sekarang)</strong></p>
+
+
+    <h3>💻 Teknologi yang Dikuasai</h3>
+    <ul>
+      <li>Frontend: HTML, CSS, JS, React, Vue</li>
+      <li>Backend: PHP, Node.js, MySQL</li>
+      <li>Tools: Git, Figma, VS Code</li>
+    </ul>
+
+    <h3>🎯 Filosofi Kerja</h3>
+    <p>
+    "<em
+        >Kode yang baik bukan hanya yang berfungsi, tetapi yang mudah
+        dipahami, di-maintain, dan dikembangkan oleh orang lain.</em
+        >" - Saya selalu berkomitmen untuk menulis clean code dan mengikuti
+        best practices dalam setiap project.
+    </p>
+
+    <h3>🚀 Minat & Hobi</h3>
+    <p>
+        Selain coding, saya aktif di komunitas tech lokal, senang berbagi
+        knowledge melalui blog, dan terus belajar teknologi terbaru. Di waktu
+        luang, saya juga menikmati fotografi dan desain grafis yang membantu
+        meningkatkan sense of design dalam UI/UX.
+    </p>
+  </section>
+
+  <section id="kontak">
+    <h2>Mari Terhubung</h2>
+
+    <ul>
+      <li><strong>Email:</strong> 10241015@student.itk.ac.id </li>
+      <li><strong>LinkedIn:</strong> linkedin.com/in/Bella-Alviana</li>
+      <li><strong>GitHub:</strong> github.com/bellaalviana</li>
+    </ul>
+
+    <h3>⏰ Availability</h3>
+      <p>Saat ini saya <span class="highlight">OPEN</span> untuk:</p>
+      <ul>
+          <li>✅ Freelance Web Development Projects</li>
+          <li>✅ Part-time Remote Opportunities</li>
+          <li>✅ Collaboration & Open Source Contribution</li>
+          <li>✅ Mentoring & Knowledge Sharing</li>
+    </ul>
+
+    <fieldset>
+      <legend>Kirim Pesan</legend>
+      <form>
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Alamat Email" required>
+        <input type="text" placeholder="Subjek" required>
+        <textarea rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </fieldset>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio Project</h2>
+
+    <article>
+      <h3>🌐 E-Commerce Platform - TechStore</h3>
+      <p>React · Node.js · MongoDB</p>
+    </article>
+
+    <article>
+      <h3>📱 Personal Finance App - MoneyWise</h3>
+      <p>Vue.js · Firebase · Chart.js</p>
+    </article>
+
+    <article>
+      <h3>🎨 Portfolio Website Generator</h3>
+      <p>HTML · CSS · JavaScript</p>
+    </article>
+
+    <aside>
+      <h3>🏅 Sertifikasi</h3>
+      <ul>
+        <li>Dicoding - Web Developer</li>
+        <li>freeCodeCamp - Responsive Web Design</li>
+      </ul>
+    </aside>
+
+    <fieldset>
+      <legend>Tertarik Kolaborasi?</legend>
+      <form>
+        <input type="text" placeholder="Nama Anda" required>
+        <input type="email" placeholder="Email Anda" required>
+        <button>Diskusi Project</button>
+      </form>
+    </fieldset>
+  </section>
+
+</main>
+
+<footer>
+  © 2025 Bella Alviana </footer>
+
+</body>
+</html>
